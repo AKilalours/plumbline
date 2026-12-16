@@ -1,7 +1,7 @@
 {
   "dataset": "rbx6-tga4",
   "watermark": "2026-12-15T19:42:39.423",
-  "next_sync": 106,
+  "next_sync": 107,
   "columns": [
     "source_row_id",
     "source_updated_at",
@@ -52,8 +52,13 @@
   ],
   "drift": [],
   "in_progress": null,
-  "bulk_rewrite": null,
-  "last_sync_at": "2026-12-16T08:43:57Z",
+  "bulk_rewrite": {
+    "timestamp": "2026-12-15T19:42:39.423",
+    "rows": 4595,
+    "of": 4595,
+    "share": 1.0
+  },
+  "last_sync_at": "2026-12-16T19:32:10Z",
   "window_ids": [
     "row-22iw~9f4k.iehf|2026-12-15T19:42:39.423",
     "row-22ph~2tbe_wepd|2026-12-15T19:42:39.423",

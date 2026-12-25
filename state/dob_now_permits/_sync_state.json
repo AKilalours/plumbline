@@ -1,7 +1,7 @@
 {
   "dataset": "rbx6-tga4",
   "watermark": "2026-12-24T19:44:55.900",
-  "next_sync": 135,
+  "next_sync": 136,
   "columns": [
     "source_row_id",
     "source_updated_at",
@@ -58,7 +58,7 @@
     "of": 2462,
     "share": 1.0
   },
-  "last_sync_at": "2026-12-25T10:51:38Z",
+  "last_sync_at": "2026-12-25T18:52:11Z",
   "window_ids": [
     "row-227c-gces.b96n|2026-12-24T19:44:55.900",
     "row-22np.fv9q~uj8m|2026-12-24T19:44:55.900",
